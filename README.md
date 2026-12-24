@@ -7,7 +7,8 @@
 ```bash
 python3 sim_esys_cap.py sa_m2 eff vmp c_f esr_ohm q0_c p_on_w vhi vlo dt_s dur_s log_dir
 
-Parameters
+```
+## Parameters
 sa_m2: Active solar cell surface area (m^2)
 
 eff: Solar cell conversion efficiency (0.0 to 1.0)
@@ -41,5 +42,5 @@ log-buff-v.csv: Timestamps (t_s) and capacitor buffer voltage (Buffer Voltage (V
 
 log-states.csv: Timestamps (t_s) when operating states or limit conditions occur (OFF, VHI, VLO, power too high, or node voltage too high)
 
-Author
+## Author
 Written by Pranav Griddaluri.
